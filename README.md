@@ -53,6 +53,6 @@ Through this project, I practiced:
 GitHub: https://github.com/muqaddaseman
 
 ## Purpose
-This project was developed as a practical exercise to strengthen front-end web development skills and understand the fundamentals of building interactive web applications.
+
 
 This project was developed as a practical exercise to strengthen front-end web development skills and understand the fundamentals of building interactive web applications.
